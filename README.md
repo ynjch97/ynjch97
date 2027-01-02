@@ -5,6 +5,7 @@
   ## Tech Stack
 
 <img src="https://img.shields.io/badge/Codex-0081A5?style=flat-square&logo=OpenAI%20Gym&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=Claude%20Code&logoColor=white"/>
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=Amazon%20AWS&logoColor=white"/>
 <img src="https://img.shields.io/badge/MS%20Azure-0078D4?style=flat-square&logo=Microsoft%20Azure&logoColor=white"/>
 <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=Jenkins&logoColor=white"/>
